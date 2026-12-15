@@ -1,0 +1,18 @@
+Microsoft heeft 3 verschillende paden waar je gegevens kan vinden over ge\"installeerde software:
+\begin{itemize}
+\item HKLM:\textbackslash Software\textbackslash Microsoft\textbackslash Windows\textbackslash CurrentVersion\textbackslash Uninstall\textbackslash *
+\item HKLM:\textbackslash Software\textbackslash WOW6432Node\textbackslash Microsoft\textbackslash Windows\textbackslash CurrentVersion\textbackslash Uninstall\textbackslash *
+\item HKCU:\textbackslash Software\textbackslash Microsoft\textbackslash Windows\textbackslash CurrentVersion\textbackslash Uninstall\textbackslash *
+\end{itemize}
+
+Maak een array SoftwarePaths die deze drie paden bevat. Met Get-ItemProperty kunnen we per pad opvragen welke software ge\"installeerd is. Doorloop de paden en haal de software lijsten op. Dat zou kunnen met:
+
+\begin{lstlisting}[language=bash]
+Get-ItemProperty $Path |
+    Where-Object { $_.DisplayName } |
+    Select-Object DisplayName, DisplayVersion, Publisher, InstallDate |
+    Sort-Object DisplayName
+\end{lstlisting}
+
+Maak een lijst van ge\"installeerde software.
+
