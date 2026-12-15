@@ -1,7 +1,7 @@
 
 Als junior systeembeheerder krijg je vaak de taak om handmatige handelingen te automatiseren. Condities (\textquote{if}, \textquote{elseif}, \textquote{else}) zijn hierin onmisbaar, omdat je script beslissingen moet kunnen nemen op basis van data of invoer.
 
-Jou opdracht is om een PowerShell-script te schrijven dat de status van een lokale of virtuele server controleert en op basis daarvan actie onderneemt. Het te maken script krijgt de naam \textquote{Check-ServerHealth.ps1}.
+Jou opdracht is om aan je PowerShell-script \textquote{SystemHealthCheck.ps1} de volgende zaken toe te voegen:
 
 De eisen waaraan het moet voldoen zijn:
 \begin{enumerate}
@@ -12,6 +12,7 @@ De eisen waaraan het moet voldoen zijn:
 	\item Als het percentage kleiner is dan 10, verschijnt er een kritieke waarschuwing in het rood.
 	\item Als het percentage kleiner is dan 25, verschijnt er een gele waarschuwing.
 	\item Anders is de schijfruimte in orde en verschijnt er een groene melding.
+	\item Voeg de data toe aan het overzicht
 	\end{itemize}
 \item Uitvoeren op disks
 	\begin{itemize}
@@ -20,6 +21,7 @@ De eisen waaraan het moet voldoen zijn:
 	\item Haal de vrije schijfruimte op van de disk (Get-Volume -DriveLetter <driveletter>)
 	\item Gebruik dezelfde test(s) als in de vorige opdracht
 	\item Bereken de hoeveelheid gebruikte GB disk ruimte
+	\item Voeg de data toe aan het overzicht
 	\end{itemize}
 \item Service-status controleren met logische operators
 	\begin{itemize}
@@ -31,6 +33,7 @@ De eisen waaraan het moet voldoen zijn:
 		\item Als de service niet draait \textbf{en} er is geen onderhoudsvenster, bericht dit dan aan de gebruiker
 		\item Gebruik in alle andere gevallen een melding dat er geen actie vereist is.
 		\end{itemize}
+	\item Voeg de data toe aan het overzicht
 	\end{itemize}
 \end{enumerate}
 
