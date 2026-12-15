@@ -13,6 +13,7 @@ Get-ItemProperty $Path |
     Select-Object DisplayName, DisplayVersion, Publisher, InstallDate |
     Sort-Object DisplayName
 \end{lstlisting}
+De Where-Object haalt alleen die data op die ook daadwerkelijk een DisplayName bevat.
 
 Maak een lijst van ge\"installeerde software.
 
