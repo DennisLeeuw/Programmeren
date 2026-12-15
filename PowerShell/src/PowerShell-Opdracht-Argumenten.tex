@@ -1,0 +1,58 @@
+\documentclass[a4paper,12pt,twoside,openright,titlepage]{article}
+
+%Additional packages
+\input{styles/packages}
+
+% Listing style
+\input{styles/lstset}
+
+% Uncomment for production
+% \syntaxonly
+
+% Style
+\pagestyle{headings}
+
+% Define document
+\author{D. Leeuw}
+\title{PowerShell Opdracht: Argumenten}
+\date{\today\\
+0.0.0\\
+\vfill
+\raggedright
+\copyright\ 2026 Dennis Leeuw\\
+\input{styles/licentie-titlepage}}
+
+
+\begin{document}
+\selectlanguage{dutch}
+
+\maketitle
+
+%%%%%%%%%%%%%%%%%%%
+%%% Introductie %%%
+%%%%%%%%%%%%%%%%%%%
+
+%%%%%%%%%%%%%%%%%
+%%% De inhoud %%%
+%%%%%%%%%%%%%%%%%
+
+\section{Laptop of in Service Window}
+\input{src/powershell-opdracht-argumenten-booleans}
+
+\section{RAM Modules}
+\input{src/powershell-opdracht-argumenten-ram_modules}
+
+\section{Verschillende hosts}
+\input{src/powershell-opdracht-argumenten-hosts}
+
+\section{Processen}
+\input{src/powershell-opdracht-argumenten-processen}
+
+%%%%%%%%%%%%%%%%%%%%%
+%%% Index and End %%%
+%%%%%%%%%%%%%%%%%%%%%
+%\backmatter
+\printindex
+\end{document}
+
+%%% Last line %%%
