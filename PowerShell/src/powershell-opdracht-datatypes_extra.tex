@@ -7,10 +7,10 @@ Voeg de volgende extra informatie toe:
 \item Gebruik een [array] om meerdere ge\"installeerde softwarepakketten op te slaan.
 \item Haal de data op met de PowerShell commando's
 	\begin{description}
-	\item[Computernaam] $env:COMPUTERNAME
-	\item[RAM] Get-CimInstance Win32_OperatingSystem | select *memory*
-	\item[CPU] Get-WmiObject Win32_Processor
-	\item[Software] Get-WmiObject -Class Win32_Product
+	\item[Computernaam] \$env:COMPUTERNAME
+	\item[RAM] Get-CimInstance Win32\_OperatingSystem | select *memory*
+	\item[CPU] Get-WmiObject Win32\_Processor
+	\item[Software] Get-WmiObject -Class Win32\_Product
 	\end{description}
 \item Gebruik een [hashtable] om alle computergegevens te verzamelen.
 \end{enumerate}
